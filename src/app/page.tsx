@@ -202,14 +202,7 @@ function generarFirmaHTML(data: SignatureData): string {
                 style="display:block;width:100%;max-width:700px;height:auto;border:0;outline:none;text-decoration:none;">
             </a>
           </p>
-          <p style="margin:0;padding:0;text-align:center;">
-            <a href="https://distripen.com/" target="_blank" rel="noopener noreferrer"
-              style="display:block;border:0;text-decoration:none;">
-              <img src="https://distripen.com/images/base-firma_banner.gif"
-                alt="Banner Distripen" width="700"
-                style="display:block;width:100%;max-width:700px;height:auto;border:0;outline:none;text-decoration:none;">
-            </a>
-          </p>
+          
 
           <!-- ENCUESTA -->
           <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;margin:15px 0 0;text-align:left;">
