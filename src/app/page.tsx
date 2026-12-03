@@ -155,8 +155,8 @@ function generarFirmaHTML(data: SignatureData): string {
                 </td>
                 <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
                   <img src="https://distripen.com/img/cms/Certificados%20Distripen/SEDEX.png"
-                    alt="SEDEX" height="30"
-                    style="display:block;height:22.5px;width:auto;max-width:100%;border:0;margin:0 auto;">
+                    alt="SEDEX" height="23"
+                    style="display:block;height:23px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
                 <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
                   <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/ecovadis.png"
