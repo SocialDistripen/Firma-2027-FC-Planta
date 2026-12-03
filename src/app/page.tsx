@@ -154,9 +154,9 @@ function generarFirmaHTML(data: SignatureData): string {
                     style="display:block;height:35px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
                 <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Smeta.png"
-                    alt="SMETA" height="30"
-                    style="display:block;height:30px;width:auto;max-width:100%;border:0;margin:0 auto;">
+                  <img src="https://distripen.com/img/cms/Certificados%20Distripen/SEDEX.png"
+                    alt="SEDEX" height="30"
+                    style="display:block;height:25px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
                 <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
                   <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/ecovadis.png"
