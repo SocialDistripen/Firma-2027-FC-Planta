@@ -26,141 +26,166 @@ function generarFirmaHTML(data: SignatureData): string {
       : `${celularCorporativo} | ${telefonoFijo}`
     : telefonoFijo;
 
-  return `<div style="max-width:700px;width:100%;margin-top:0;margin-right:auto;margin-bottom:0;margin-left:auto;">
-  <table style="border-collapse:collapse;color:#212121;font-family:Helvetica,Arial,sans-serif;font-size:12px;width:100%;" cellspacing="0" cellpadding="0" border="0" align="left">
+    return `
+<div style="display:block;clear:both;float:none;width:100%;max-width:700px;margin:0;padding:0;">
+  <table width="700" cellspacing="0" cellpadding="0" border="0" role="presentation"
+    style="width:100%;max-width:700px;border-collapse:collapse;table-layout:fixed;margin:0;padding:0;color:#212121;font-family:Helvetica,Arial,sans-serif;font-size:12px;">
     <tbody>
-
+      <!-- LOGO, DATOS Y FOTO -->
       <tr>
-        <!-- LOGO + DATOS + FOTO -->
-        <td style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;" colspan="3">
-          <table cellspacing="0" cellpadding="0" border="0" width="100%">
+        <td width="245" align="center" valign="middle"
+          style="width:35%;padding:5px;vertical-align:middle;">
+          <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Logo.png"
+            alt="Logo Distripen" width="175"
+            style="display:block;width:100%;max-width:175px;height:auto;border:0;outline:none;text-decoration:none;margin:0 auto;">
+        </td>
+
+        <td width="245" valign="middle"
+          style="width:35%;padding:5px 10px;vertical-align:middle;overflow-wrap:anywhere;word-wrap:break-word;">
+          <p style="margin:0;padding:0;">
+            <span style="font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.2;font-weight:bold;color:#333333;">
+              ${nombre}
+            </span>
+          </p>
+
+          <p style="margin:4px 0 8px;padding:0;">
+            <span style="background-color:#FFD93D;color:#333333;padding:7px 10px;border-radius:20px;display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:1.2;font-weight:bold;">
+              ${cargo}
+            </span>
+          </p>
+
+          <!-- CONTACTO -->
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation"
+            style="width:100%;table-layout:fixed;border-collapse:collapse;">
             <tbody>
               <tr>
-                <!-- LOGO -->
-                <td style="width:33%;text-align:center;vertical-align:middle;">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Logo.png" alt="Logo Distripen" width="175" style="width:175px;max-width:175px;height:auto;display:block;margin-top:0;margin-right:auto;margin-bottom:0;margin-left:auto;border:0;">
+                <td width="30" valign="middle" style="width:30px;padding:3px 5px 3px 0;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-whatsapp.png"
+                    alt="Celular" width="24"
+                    style="display:block;width:24px;height:auto;border:0;">
                 </td>
-                <!-- DATOS -->
-                <td style="width:33%;padding-top:0;padding-right:10px;padding-bottom:0;padding-left:10px;vertical-align:middle;">
-                  <p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0;">
-                    <span style="font-family:'Arial Black','Arial Bold',Gadget,sans-serif;font-size:18px;font-weight:900;color:#333333;display:block;">${nombre}</span>
-                  </p>
-                  <p style="margin-top:4px;margin-right:0;margin-bottom:0;margin-left:0;">
-                    <span style="background-color:#FFD93D;color:#333333;padding-top:7px;padding-right:10px;padding-bottom:7px;padding-left:10px;border-radius:50px;display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;">${cargo}</span>
-                  </p>
+                <td valign="middle" style="padding:3px 0;overflow-wrap:anywhere;word-wrap:break-word;">
+                  <span style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;font-weight:bold;color:#212121;">
+                    ${contactoLinea}
+                  </span>
+                </td>
+              </tr>
 
-                  <!-- CONTACTO -->
-                  <table cellspacing="0" cellpadding="0" border="0">
-                    <tbody>
-                      <tr>
-                        <td style="padding-top:2px;padding-right:8px;padding-bottom:2px;padding-left:0;vertical-align:middle;">
-                          <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-whatsapp.png" alt="Celular" width="24" height="24" style="width:24px;height:24px;display:block;border:0;">
-                        </td>
-                        <td style="padding-top:2px;padding-right:0;padding-bottom:2px;padding-left:0;vertical-align:middle;">
-                          <span style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#212121;">${contactoLinea}</span>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td style="padding-top:2px;padding-right:8px;padding-bottom:2px;padding-left:0;vertical-align:middle;">
-                          <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-ubicacion.png" alt="Ubicación" width="21" style="width:21px;height:auto;display:block;border:0;">
-                        </td>
-                        <td style="padding-top:2px;padding-right:0;padding-bottom:2px;padding-left:0;vertical-align:middle;">
-                          <a style="color:#212121;text-decoration:none;" href="https://maps.app.goo.gl/BgW6YaRzJY255meK7" target="_blank">
-                            <span style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#212121;">Carrera 68H No. 65 - 32, Bogotá</span>
-                          </a>
-                        </td>
-                      </tr>
-                      <tr>
-                        <td style="padding-top:2px;padding-right:8px;padding-bottom:2px;padding-left:0;vertical-align:middle;">
-                          <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-web.png" alt="Página web" width="24" height="24" style="width:24px;height:24px;display:block;border:0;">
-                        </td>
-                        <td style="padding-top:2px;padding-right:0;padding-bottom:2px;padding-left:0;vertical-align:middle;">
-                          <a style="color:#212121;text-decoration:none;" href="http://www.distripen.com/" target="_blank">
-                            <span style="font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:bold;color:#212121;">www.distripen.com</span>
-                          </a>
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
-                  <!-- REDES -->
-                  <table cellspacing="0" cellpadding="0" border="0" style="margin-top:15px;margin-right:0;margin-bottom:0;margin-left:0;border-collapse:collapse;">
-                    <tbody>
-                      <tr>
-                        <td style="padding-top:0;padding-right:5px;padding-bottom:0;padding-left:0;vertical-align:middle;">
-                          <a style="text-decoration:none;border:0;display:block;line-height:0;" href="https://es-la.facebook.com/distripen" target="_blank">
-                            <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-faebook.png" alt="Facebook" width="24" height="24" style="width:24px;height:24px;display:block;border:0;outline:none;text-decoration:none;">
-                          </a>
-                        </td>
-                        <td style="padding-top:0;padding-right:5px;padding-bottom:0;padding-left:0;vertical-align:middle;">
-                          <a style="text-decoration:none;border:0;display:block;line-height:0;" href="https://www.instagram.com/distripen/?hl=es" target="_blank">
-                            <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-instagram.png" alt="Instagram" width="24" height="24" style="width:24px;height:24px;display:block;border:0;outline:none;text-decoration:none;">
-                          </a>
-                        </td>
-                        <td style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;vertical-align:middle;">
-                          <a style="text-decoration:none;border:0;display:block;line-height:0;" href="https://co.linkedin.com/company/distripen" target="_blank">
-                            <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-linkedin.png" alt="LinkedIn" width="24" height="24" style="width:24px;height:24px;display:block;border:0;outline:none;text-decoration:none;">
-                          </a>
-                        </td>
-                      </tr>
-                    </tbody>
-                  </table>
+              <tr>
+                <td width="30" valign="middle" style="width:30px;padding:3px 5px 3px 0;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-ubicacion.png"
+                    alt="Ubicación" width="21"
+                    style="display:block;width:21px;height:auto;border:0;">
                 </td>
-                <!-- FOTO PERFIL -->
-                <td style="width:33%;text-align:center;vertical-align:middle;">
-                  <img src="${fotoUrl}" alt="Foto perfil" width="180" style="width:180px;max-width:180px;height:auto;display:block;margin:0 auto;border:0;">
+                <td valign="middle" style="padding:3px 0;overflow-wrap:anywhere;word-wrap:break-word;">
+                  <a href="https://maps.app.goo.gl/BgW6YaRzJY255meK7" target="_blank"
+                    style="color:#212121;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;font-weight:bold;">
+                    Carrera 68H No. 65 - 32, Bogotá
+                  </a>
+                </td>
+              </tr>
+
+              <tr>
+                <td width="30" valign="middle" style="width:30px;padding:3px 5px 3px 0;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-web.png"
+                    alt="Página web" width="24"
+                    style="display:block;width:24px;height:auto;border:0;">
+                </td>
+                <td valign="middle" style="padding:3px 0;">
+                  <a href="https://www.distripen.com/" target="_blank"
+                    style="color:#212121;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;font-weight:bold;">
+                    www.distripen.com
+                  </a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+
+          <!-- REDES -->
+          <table cellspacing="0" cellpadding="0" border="0" role="presentation"
+            style="margin:12px 0 0;border-collapse:collapse;">
+            <tbody>
+              <tr>
+                <td style="padding:0 5px 0 0;vertical-align:middle;">
+                  <a href="https://es-la.facebook.com/distripen" target="_blank" style="display:block;border:0;text-decoration:none;">
+                    <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-faebook.png"
+                      alt="Facebook" width="24" height="24" style="display:block;width:24px;height:24px;border:0;">
+                  </a>
+                </td>
+                <td style="padding:0 5px 0 0;vertical-align:middle;">
+                  <a href="https://www.instagram.com/distripen/?hl=es" target="_blank" style="display:block;border:0;text-decoration:none;">
+                    <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-instagram.png"
+                      alt="Instagram" width="24" height="24" style="display:block;width:24px;height:24px;border:0;">
+                  </a>
+                </td>
+                <td style="padding:0;vertical-align:middle;">
+                  <a href="https://co.linkedin.com/company/distripen" target="_blank" style="display:block;border:0;text-decoration:none;">
+                    <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/icono-linkedin.png"
+                      alt="LinkedIn" width="24" height="24" style="display:block;width:24px;height:24px;border:0;">
+                  </a>
                 </td>
               </tr>
             </tbody>
           </table>
         </td>
+
+        <td width="210" align="center" valign="middle"
+          style="width:30%;padding:5px;vertical-align:middle;">
+          <img src="${fotoUrl}" alt="Foto de perfil" width="180"
+            style="display:block;width:100%;max-width:180px;height:auto;border:0;outline:none;text-decoration:none;margin:0 auto;">
+        </td>
       </tr>
 
       <!-- CERTIFICADOS -->
       <tr>
-        <td style="border-top:0px solid #ddd;padding:5px 0px 5px 0px" colspan="3">
-          <table cellspacing="0" cellpadding="0" border="0" width="100%">
+        <td colspan="3" style="padding:5px 0;border-top:0;">
+          <table width="100%" cellspacing="0" cellpadding="0" border="0" role="presentation"
+            style="width:100%;table-layout:fixed;border-collapse:collapse;">
             <tbody>
               <tr>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/EQA.png" alt="EQA" height="50" style="height:50px;width:auto;max-width:100%;display:block;margin:0 auto;border:0;">
-                  
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/EQA.png"
+                    alt="EQA" height="50"
+                    style="display:block;height:50px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Fenalco.png" alt="Fenalco Solidario" height="35" style="height:35px;width:auto;max-width:100%;display:block;margin:0 auto;border:0;">
-                  
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Fenalco.png"
+                    alt="Fenalco Solidario" height="35"
+                    style="display:block;height:35px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Smeta.png" alt="SMETA" height="30" style="height:30px;width:auto;max-width:100%;display:block;margin:0 auto;border:0;">
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/Smeta.png"
+                    alt="SMETA" height="30"
+                    style="display:block;height:30px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
-                <td style="width:25%;text-align:center;vertical-align:middle;padding:5px">
-                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/ecovadis.png" alt="Ecovadis" height="21" style="height:21px;width:auto;max-width:100%;display:block;margin:0 auto;border:0;">
+                <td width="25%" align="center" valign="middle" style="width:25%;padding:5px;">
+                  <img src="https://distripen.com/img/cms/Firma%20Asesores%202025/ecovadis.png"
+                    alt="EcoVadis" height="21"
+                    style="display:block;height:21px;width:auto;max-width:100%;border:0;margin:0 auto;">
                 </td>
               </tr>
               <tr>
-                <td style="text-align:center;vertical-align:center;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">ISO 9001 Calidad
-                  </font></b></p>
-                  
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>ISO 9001 Calidad</b>
+                  </p>
                 </td>
-                <td style="text-align:center;vertical-align:middle;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">Carbono Neutro
-                  </font></b></p>
-                  
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>Carbono Neutro</b>
+                  </p>
                 </td>
-                <td style="text-align:center;vertical-align:middle;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">Comercio Ético                
-                  </font></b></p>
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>Comercio Ético</b>
+                  </p>
                 </td>
-                <td style="text-align:center;vertical-align:middle;padding:0px">
-                  <p style="font-size:0.8rem;color:#6d6d6d;margin:0px 0px 5px">
-                    <b><font face="arial, sans-serif">Sostenibilidad y <br>Resp. Social
-                  </font></b></p>
+                <td align="center" valign="middle" style="padding:0 2px 5px;">
+                  <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.3;color:#6d6d6d;margin:0 0 5px;">
+                    <b>Sostenibilidad y<br>Resp. Social</b>
+                  </p>
                 </td>
               </tr>
-              
             </tbody>
           </table>
         </td>
@@ -168,26 +193,37 @@ function generarFirmaHTML(data: SignatureData): string {
 
       <!-- BANNERS -->
       <tr>
-        <td style="padding-top:0;padding-right:0;padding-bottom:0;padding-left:0;" colspan="3">
-          <p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0;text-align:center;padding-bottom:5px;">
-            <a rel="noopener noreferrer" href="https://distripen.com/blog/" target="_blank">
-              <img src="https://distripen.com/images/Banner-Correo-blog.png" alt="Banner Blog" width="700" style="width:700px;max-width:100%;height:auto;display:block;margin:0 auto;border:0;">
+        <td colspan="3" style="padding:0;">
+          <p style="margin:0 0 5px;padding:0;text-align:center;">
+            <a href="https://distripen.com/blog/" target="_blank" rel="noopener noreferrer"
+              style="display:block;border:0;text-decoration:none;">
+              <img src="https://distripen.com/images/Banner-Correo-blog.png"
+                alt="Banner Blog Distripen" width="700"
+                style="display:block;width:100%;max-width:700px;height:auto;border:0;outline:none;text-decoration:none;">
             </a>
           </p>
-          <p style="margin-top:0;margin-right:0;margin-bottom:0;margin-left:0;text-align:center;">
-            <a rel="noopener noreferrer" href="https://distripen.com/" target="_blank">
-              <img src="http://distripen.com/images/base-firma_banner.gif" alt="Banner Distripen" width="700" style="width:700px;max-width:100%;height:auto;display:block;margin:0 auto;border:0;">
+          <p style="margin:0;padding:0;text-align:center;">
+            <a href="https://distripen.com/" target="_blank" rel="noopener noreferrer"
+              style="display:block;border:0;text-decoration:none;">
+              <img src="https://distripen.com/images/base-firma_banner.gif"
+                alt="Banner Distripen" width="700"
+                style="display:block;width:100%;max-width:700px;height:auto;border:0;outline:none;text-decoration:none;">
             </a>
           </p>
+
+          <!-- ENCUESTA -->
+          <p style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:1.4;margin:15px 0 0;text-align:left;">
+            Si desea diligenciar la encuesta de calidad, por favor ingrese
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSeNvfBzRDKwUUuG8LSlFoF6YeNLKvHOywDGpjSJ2uvO107gZg/viewform"
+              target="_blank">aquí</a>.
+          </p>
+
           <!-- AVISO LEGAL -->
-          <p style="margin-top:15px;margin-right:0;margin-bottom:0;margin-left:0;text-align:justify;">
-  Si desea diligenciar la encuesta de calidad, por favor ingrese 
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSeNvfBzRDKwUUuG8LSlFoF6YeNLKvHOywDGpjSJ2uvO107gZg/viewform" target="_blank">
-    aquí
-  </a>.
-</p>
-          <p style="font-family:Arial,Helvetica,sans-serif;font-size:10px;color:#555555;line-height:1.4;margin-top:15px;margin-right:0;margin-bottom:0;margin-left:0;text-align:justify;">
-            AVISO LEGAL: La información contenida en este mensaje es confidencial y para uso exclusivo de la persona u organización a la cual está dirigida. Si no es el receptor autorizado, cualquier retención, difusión, distribución o copia de este mensaje es prohibida y sancionada por la ley. Si por error recibe este mensaje, por favor reenvíelo al remitente y borre el mensaje recibido inmediatamente. Los archivos anexos han sido escaneados y se cree que están libres de virus. Sin embargo, es responsabilidad del receptor asegurarse de ello. DISTRIPEN no se hace responsable por pérdidas o daños causados por su uso. Si desea diligenciar una No Conformidad, por favor ingrese <a rel="noopener noreferrer" style="color:#555555;" href="https://www.appsheet.com/newshortcut/d71ac75e-6f49-4870-b09d-e67dad77a0ba" target="_blank">aquí</a>.
+          <p style="font-family:Arial,Helvetica,sans-serif;font-size:10px;line-height:1.4;color:#555555;margin:15px 0 0;text-align:justify;">
+            AVISO LEGAL: La información contenida en este mensaje es confidencial y para uso exclusivo de la persona u organización a la cual está dirigida. Si no es el receptor autorizado, cualquier retención, difusión, distribución o copia de este mensaje es prohibida y sancionada por la ley. Si por error recibe este mensaje, por favor reenvíelo al remitente y borre el mensaje recibido inmediatamente. Los archivos anexos han sido escaneados y se cree que están libres de virus. Sin embargo, es responsabilidad del receptor asegurarse de ello. DISTRIPEN no se hace responsable por pérdidas o daños causados por su uso. Si desea diligenciar una No Conformidad, por favor ingrese
+            <a rel="noopener noreferrer" style="color:#555555;"
+              href="https://www.appsheet.com/newshortcut/d71ac75e-6f49-4870-b09d-e67dad77a0ba"
+              target="_blank">aquí</a>.
           </p>
         </td>
       </tr>
